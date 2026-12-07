@@ -1,10 +1,13 @@
 # 山西启奥 304B7 高硼不锈钢深度研究
 
-手机阅读版：**https://wangli203616.github.io/qiao-304b7-report/**
+**3 页摘要（手机首页）：** https://wangli203616.github.io/qiao-304b7-report/  
+**完整版（29 页）：** https://wangli203616.github.io/qiao-304b7-report/full.html  
+**PDF 下载：** https://wangli203616.github.io/qiao-304b7-report/qiao-304b7-report.pdf
 
 ## 内容
 
-- `index.html` — 手机优先的单页报告：目录跳转、深色模式、移动端表格自动变卡片。
+- `index.html` — 3 页摘要首页：一句话结论、五条关键证据、竞争格局、六个验证问题。
+- `full.html` — 完整版：材料特性、用途、中美对比、公司尽调、风险清单与来源。
 - `qiao-304b7-report.pdf` — 29 页 PDF 版（约 0.5 MB），适合微信发送。
 - `report.md` — Markdown 源文，便于检索和二次编辑。
 
